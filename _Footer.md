@@ -1,0 +1,1 @@
+Copyright 2018 [Longbeard](https://longbeard.com)
